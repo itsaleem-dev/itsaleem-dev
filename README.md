@@ -71,7 +71,7 @@ Leading the vision, strategy, branding, and operations of a career-focused techn
 - 👨‍💻 Role: MERN Stack Developer Intern
 - ⚛️ Frontend: React.js Next.js
 - ⚙️ Backend: Node.js & Express.js
-- 🍃 Database: MongoDB Supabase Firebase
+- 🍃 Database: MongoDB
 - 🗄️ Additional Database: PostgreSQL
 - 🔌 APIs: REST APIs & Integration
 - 🔥 Backend Services: Supabase & Firebase
