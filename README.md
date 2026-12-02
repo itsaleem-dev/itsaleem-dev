@@ -44,7 +44,7 @@ I also contribute to the developer community as a **Technical Team Member at Goo
 
 ### 🚀 SIT – Frontend Developer Bootcamp Intern
 
-Selected for the Frontend Developer Bootcamp Internship at Saylani Mass IT Training (SMIT), among **150 selected candidates out of approximately 900 applicants**.
+Selected for the Frontend Developer Bootcamp Internship at Saylani IT (SIT), among **150 selected candidates out of approximately 900 applicants**.
 
 ### 🌐 Google Developer Groups on Campus – MAJU
 
