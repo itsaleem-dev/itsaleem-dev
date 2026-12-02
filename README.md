@@ -42,7 +42,7 @@ I also contribute to the developer community as a **Technical Team Member at Goo
 
 ## 🏆 ACHIEVEMENTS & PROFESSIONAL ROLES
 
-### 🚀 SMIT – Frontend Developer Bootcamp Intern
+### 🚀 SIT – Frontend Developer Bootcamp Intern
 
 Selected for the Frontend Developer Bootcamp Internship at Saylani Mass IT Training (SMIT), among **150 selected candidates out of approximately 900 applicants**.
 
