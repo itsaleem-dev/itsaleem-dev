@@ -32,7 +32,7 @@ I'm passionate about building modern web applications, solving real-world proble
 
 My development journey started with frontend development and has expanded into backend development, database management, REST APIs, and full-stack JavaScript.
 
-Currently, I'm strengthening my MERN Stack development skills through practical learning and hands-on experience at **Saylani Mass IT Training (SMIT)**.
+Currently, I'm strengthening my MERN Stack development skills through practical learning and hands-on experience at **Saylani IT (SIT)**.
 
 I also contribute to the developer community as a **Technical Team Member at Google Developer Groups on Campus – MAJU**, while mentoring aspiring developers through my teaching role.
 
