@@ -1,240 +1,304 @@
-👨‍💻 ABDUL ALEEM
-Full Stack Developer | Software Engineer
+# 👨‍💻 Abdul Aleem
+### Full Stack Developer | Software Engineer | Web Development Instructor
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&text=ABDUL%20ALEEM&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20SOFTWARE%20ENGINEER&descAlignY=62&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:253900&height=230&section=header&text=ABDUL%20ALEEM&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=60&descSize=16" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=A8D500&center=true&vCenter=true&width=900&lines=MERN+Stack+Developer+%40+SMIT.;Technical+Team+Member+%40+GDGoC+MAJU.;Web+Development+Instructor.;Founder+%26+CEO+%40+Nexovia+Skills+Academy.;Building+Ideas+Into+Real+Products."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=A8D500&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer+%40+SMIT;Technical+Team+Member+%40+GDGoC+MAJU;Senior+Web+Development+Instructor;Founder+%26+CEO+%40+Nexovia+Skills+Academy;Turning+Ideas+Into+Digital+Solutions" />
 
 <br/>
 
 <a href="https://github.com/itsaleem-dev">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/abdul-aleem-khatri-9aaba9389/">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=itsaleem-dev&label=PROFILE%20VIEWS&color=A8D500&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=itsaleem-dev&label=PROFILE%20VIEWS&color=A8D500&style=flat-square" />
 
 </div>
 
-👨‍💻 ABOUT ME
+---
 
-Hi, I'm Abdul Aleem, a Software Engineer, MERN Stack Developer, and Web Development Instructor.
+## 👨‍💻 About Me
 
-I'm passionate about building modern web applications, solving real-world problems, and transforming innovative ideas into practical digital products.
+Hi! I'm **Abdul Aleem**, a Software Engineer, MERN Stack Developer, and Web Development Instructor passionate about building modern, scalable, and user-focused digital solutions.
 
-My development journey started with frontend development and has expanded into backend development, database management, REST APIs, and full-stack JavaScript technologies.
+I enjoy transforming ideas into practical applications, solving real-world problems, and continuously exploring new technologies.
 
-Currently, I'm strengthening my MERN Stack development skills through practical learning and hands-on experience at Saylani IT (SIT).
+My journey started with frontend development and has expanded into backend engineering, database management, REST API development, and full-stack JavaScript applications.
 
-I also contribute to the developer community as a Technical Team Member at Google Developer Groups on Campus – MAJU, while mentoring aspiring developers through my teaching role.
+Currently, I'm enhancing my full-stack development skills through hands-on learning and practical experience at **Saylani IT (SMIT)**.
 
-Learn → Build → Solve → Improve → Ship.
-🏆 ACHIEVEMENTS & PROFESSIONAL ROLES
-🚀 SIT – Frontend Developer Bootcamp Intern
+Alongside development, I actively contribute to the developer community as a **Technical Team Member at Google Developer Groups on Campus – MAJU** and mentor aspiring developers through teaching.
 
-Selected for the Frontend Developer Bootcamp Internship at Saylani IT (SIT), among 150 selected candidates out of approximately 900 applicants.
+**My Development Philosophy:**
 
-🌐 Google Developer Groups on Campus – MAJU
+`Learn → Build → Solve → Improve → Ship`
 
-Technical Team Member | 2026–2027
+---
 
-Contributing to technical activities, student engagement, and technology-driven initiatives within the developer community.
+## 🏆 Achievements & Professional Experience
 
-👨‍🏫 Career Boosting Learning Academy
+### 🚀 Saylani Mass IT Training (SMIT)
+**Frontend Developer Bootcamp Intern**
 
-Senior Web Development Instructor
+- Selected among approximately 150 candidates from around 900 applicants.
+- Developing practical frontend development skills.
+- Strengthening problem-solving and project-building abilities.
 
-Mentoring students in frontend development, JavaScript, practical coding, debugging, and project-based learning.
+### 🌐 Google Developer Groups on Campus – MAJU
+**Technical Team Member | 2026–2027**
 
-🟢 CURRENT FOCUS
-👨‍💻 Role: MERN Stack Developer Intern
-⚛️ Frontend: React.js, Next.js
-⚙️ Backend: Node.js & Express.js
-🍃 Database: MongoDB
-🗄️ Additional Database: PostgreSQL
-🔌 APIs: REST APIs & Integration
-🔥 Backend Services: Supabase & Firebase
-🛠️ Tools: Git, GitHub & Postman
-☁️ Deployment: Vercel & Netlify
-📚 Learning: Advanced MERN Stack Development
-🧠 TECH STACK & TECHNOLOGIES
-💻 Languages
+- Contributing to technical initiatives and developer community activities.
+- Supporting student engagement and technology-driven events.
+- Collaborating with fellow developers and technology enthusiasts.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js"/>
-</p>
+### 👨‍🏫 Career Boosting Learning Academy
+**Senior Web Development Instructor**
 
-HTML5 CSS3 Bootstrap 5 JavaScript ES6+
+- Teaching modern web development fundamentals.
+- Mentoring students in HTML, CSS, Bootstrap, and JavaScript.
+- Guiding students through practical coding and project-based learning.
 
-⚛️ Frontend Development
+### 💼 Nexovia Skills Academy
+**Founder & CEO**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,next,typescript,tailwindcss"/>
-</p>
+- Building an educational initiative focused on technology and digital skills.
+- Promoting practical learning and skill development.
 
-React.js Next.js TypeScript Tailwind CSS
+---
 
-⚙️ Backend Development
+## 🎯 Current Focus
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-</p>
+| Area | Technologies |
+|---|---|
+| Frontend | React.js, Next.js, TypeScript |
+| Styling | HTML5, CSS3, Bootstrap, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Databases | MongoDB, PostgreSQL |
+| Backend Services | Firebase, Supabase |
+| API Development | REST APIs, API Integration |
+| Tools | Git, GitHub, VS Code, Postman |
+| Deployment | Vercel, Netlify |
 
-Node.js Express.js REST APIs
+**Currently Learning:** Advanced MERN Stack Development, scalable application architecture, authentication, and database optimization.
 
-🗄️ Databases
+---
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
-</p>
+## 🧠 Technical Skills
 
-MongoDB PostgreSQL
-
-🔥 Backend Services
+### 💻 Programming Languages & Fundamentals
 
 <p>
-<img src="https://skillicons.dev/icons?i=firebase,supabase"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" />
 </p>
 
-Firebase Supabase Authentication Database Integration
+HTML5 • CSS3 • JavaScript ES6+ • TypeScript
 
-🛠️ Tools & Development
+### ⚛️ Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=react,next,bootstrap,tailwind" />
 </p>
 
-Git GitHub VS Code Postman
+React.js • Next.js • Bootstrap 5 • Tailwind CSS
 
-☁️ Deployment & Hosting
+### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=vercel,netlify"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-Vercel Netlify
+Node.js • Express.js • REST API Development • Authentication
 
-🔥 MERN STACK
+### 🗄️ Databases & Backend Services
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,supabase" />
+</p>
+
+MongoDB • PostgreSQL • Firebase • Supabase
+
+### 🛠️ Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+Git • GitHub • VS Code • Postman
+
+### ☁️ Deployment & Hosting
+
+<p>
+<img src="https://skillicons.dev/icons?i=vercel,netlify" />
+</p>
+
+Vercel • Netlify
+
+---
+
+## 🔥 MERN Stack
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
 
-MongoDB → Express.js → React.js → Node.js
+**MongoDB → Express.js → React.js → Node.js**
 
-Frontend | Backend | APIs | Database
+*Building Full-Stack Applications from Frontend to Backend.*
 
 </div>
 
-🚀 FEATURED PROJECTS
-🔐 MERN Authentication System
+---
 
-A full-stack authentication system featuring user registration, login, protected routes, and JWT-based authentication.
+## 🚀 Featured Projects
 
-Technologies: React.js, Node.js, Express.js, MongoDB, JWT
+### 🔐 MERN Authentication System
 
-💰 Smart Money Dashboard
+A full-stack authentication application designed to provide secure user access and protected resources.
 
-A responsive personal finance dashboard designed to manage income and expenses with interactive features.
+**Key Features:**
+- User Registration & Login
+- JWT-Based Authentication
+- Protected Routes
+- Backend API Integration
 
-Technologies: HTML, CSS, JavaScript, LocalStorage
+**Technologies:** React.js • Node.js • Express.js • MongoDB • JWT
 
-🚦 Traffic Signal Checker
+### 💰 Smart Money Dashboard
 
-An interactive JavaScript application demonstrating conditional logic and dynamic user interface updates.
+A responsive personal finance dashboard for tracking income and expenses.
 
-Technologies: HTML, CSS, JavaScript
+**Key Features:**
+- Income and Expense Management
+- Interactive Dashboard
+- Dynamic UI Updates
+- Local Storage Integration
 
-⚛️ React Applications
+**Technologies:** HTML • CSS • JavaScript • LocalStorage
 
-A collection of React projects exploring reusable components, hooks, state management, routing, and API integration.
+### 🚦 Traffic Signal Checker
 
-Technologies: React.js, JavaScript, REST APIs
+An interactive JavaScript application demonstrating programming logic and dynamic user interaction.
 
-👨‍🏫 WEB DEVELOPMENT INSTRUCTOR
+**Key Features:**
+- Conditional Logic
+- Dynamic UI Updates
+- Interactive User Experience
 
-I enjoy sharing my knowledge and helping beginners develop confidence in programming and web development.
+**Technologies:** HTML • CSS • JavaScript
 
-📚 Teaching Areas
-HTML5 & CSS3
-Bootstrap 5
-JavaScript ES6+
-DOM Manipulation
-Git & GitHub
-Website Deployment
-Practical Web Development Projects
+### ⚛️ React Applications
 
-Teaching Philosophy:
+A collection of React-based projects focused on modern frontend development.
 
-Understand → Practice → Build → Deploy → Improve.
-🎯 2026 DEVELOPMENT GOALS
-Strengthen advanced JavaScript concepts.
-Build production-ready MERN Stack applications.
-Improve React.js architecture and state management.
-Master Node.js and Express.js.
-Learn secure authentication and authorization.
-Improve MongoDB and PostgreSQL database design.
-Develop scalable REST APIs.
-Explore modern software engineering practices.
-Contribute to collaborative development projects.
-📊 GITHUB STATISTICS
+**Key Concepts:**
+- Reusable Components
+- React Hooks
+- State Management
+- Routing
+- REST API Integration
+
+**Technologies:** React.js • JavaScript • REST APIs
+
+---
+
+## 👨‍🏫 Teaching & Mentorship
+
+I believe in making programming accessible through practical learning, real-world examples, and hands-on projects.
+
+**Teaching Areas:**
+
+- HTML5 & CSS3
+- Bootstrap 5
+- JavaScript ES6+
+- DOM Manipulation
+- Git & GitHub
+- Website Deployment
+- Practical Web Development
+
+**Teaching Philosophy:**
+
+`Understand → Practice → Build → Deploy → Improve`
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=itsaleem-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8D500&icon_color=A8D500&text_color=FFFFFF" height="180"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=itsaleem-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8D500&icon_color=A8D500&text_color=FFFFFF" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsaleem-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8D500&text_color=FFFFFF" height="180"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsaleem-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8D500&text_color=FFFFFF" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=itsaleem-dev&hide_border=true&background=0D1117&ring=A8D500&fire=A8D500&currStreakLabel=A8D500&sideLabels=FFFFFF&dates=888888" width="70%"/>
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=itsaleem-dev&hide_border=true&background=0D1117&ring=A8D500&fire=A8D500&currStreakLabel=A8D500&sideLabels=FFFFFF&dates=888888" />
 
 </div>
 
-🐍 CONTRIBUTION GRAPH
+---
+
+## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsaleem-dev/itsaleem-dev/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/itsaleem-dev/itsaleem-dev/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
-💡 MY DEVELOPER MINDSET
+---
+
+## 🎯 2026 Development Goals
+
+- [ ] Master advanced JavaScript concepts.
+- [ ] Build production-ready MERN Stack applications.
+- [ ] Improve React architecture and state management.
+- [ ] Strengthen Node.js and Express.js expertise.
+- [ ] Implement secure authentication and authorization.
+- [ ] Improve MongoDB and PostgreSQL database design.
+- [ ] Develop scalable REST APIs.
+- [ ] Explore modern software engineering practices.
+- [ ] Contribute to collaborative development projects.
+
+---
+
+## 💡 My Developer Mindset
 
 <div align="center">
 
-THINK → DESIGN → DEVELOP → DEBUG → IMPROVE → SHIP
+### THINK → DESIGN → DEVELOP → DEBUG → IMPROVE → SHIP
 
-<br/>
-
-Build with purpose. Learn continuously. Improve consistently.
+**Build with Purpose. Learn Continuously. Improve Consistently.**
 
 </div>
 
-🤝 LET'S CONNECT
+---
 
-I'm always open to connecting with developers, mentors, technology enthusiasts, and organizations to exchange ideas, collaborate on projects, and explore new opportunities.
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, mentors, technology enthusiasts, and organizations.
+
+Whether it's collaborating on projects, sharing knowledge, exploring opportunities, or discussing innovative ideas, feel free to connect!
 
 <div align="center">
 
 <a href="https://github.com/itsaleem-dev">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/abdul-aleem-khatri-9aaba9389/">
-<img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+<img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
 <br/><br/>
 
-LEARN → BUILD → GROW 🚀
+### LEARN → BUILD → GROW 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=gradient" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:253900,100:0D1117" width="100%" />
 
 </div>
