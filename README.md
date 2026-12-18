@@ -5,7 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:253900&height=230&section=header&text=ABDUL%20ALEEM&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=60&descSize=16" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=A8D500&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer+%40+SMIT;Technical+Team+Member+%40+GDGoC+MAJU;Senior+Web+Development+Instructor;Founder+%26+CEO+%40+Nexovia+Skills+Academy;Turning+Ideas+Into+Digital+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=A8D500&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer+%40+SMIT;Technical+Team+Member+%40+GDGoC+MAJU;Senior+Web+Development+Instructor;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions" />
 
 <br/>
 
@@ -64,12 +64,6 @@ Alongside development, I actively contribute to the developer community as a **T
 - Teaching modern web development fundamentals.
 - Mentoring students in HTML, CSS, Bootstrap, and JavaScript.
 - Guiding students through practical coding and project-based learning.
-
-### 💼 Nexovia Skills Academy
-**Founder & CEO**
-
-- Building an educational initiative focused on technology and digital skills.
-- Promoting practical learning and skill development.
 
 ---
 
