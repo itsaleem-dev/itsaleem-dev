@@ -1,5 +1,5 @@
 👨‍💻 ABDUL ALEEM
-Full Stack Developer • Software Engineer
+Full Stack Developer | Software Engineer
 
 <div align="center">
 
@@ -161,7 +161,7 @@ Technologies: React.js, JavaScript, REST APIs
 
 I enjoy sharing my knowledge and helping beginners develop confidence in programming and web development.
 
-Teaching Areas
+📚 Teaching Areas
 HTML5 & CSS3
 Bootstrap 5
 JavaScript ES6+
@@ -190,6 +190,8 @@ Contribute to collaborative development projects.
 <img src="https://github-readme-stats.vercel.app/api?username=itsaleem-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A8D500&icon_color=A8D500&text_color=FFFFFF" height="180"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsaleem-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A8D500&text_color=FFFFFF" height="180"/>
+
+<br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsaleem-dev&hide_border=true&background=0D1117&ring=A8D500&fire=A8D500&currStreakLabel=A8D500&sideLabels=FFFFFF&dates=888888" width="70%"/>
 
