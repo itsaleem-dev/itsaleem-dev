@@ -1,4 +1,7 @@
- <div align="center">
+👨‍💻 ABDUL ALEEM
+Full Stack Developer • Software Engineer
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&text=ABDUL%20ALEEM&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20SOFTWARE%20ENGINEER&descAlignY=62&descSize=17" width="100%"/>
 
@@ -19,195 +22,168 @@
 
 </div>
 
----
+👨‍💻 ABOUT ME
 
-## 👨‍💻 ABOUT ME
+Hi, I'm Abdul Aleem, a Software Engineer, MERN Stack Developer, and Web Development Instructor.
 
-Hi, I'm **Abdul Aleem**, a Software Engineer, Full Stack Developer ( MERN ), Web Development Instructor.
+I'm passionate about building modern web applications, solving real-world problems, and transforming innovative ideas into practical digital products.
 
-I'm passionate about building modern web applications, solving real-world problems, and turning ideas into practical digital products.
+My development journey started with frontend development and has expanded into backend development, database management, REST APIs, and full-stack JavaScript technologies.
 
-My development journey started with frontend development and has expanded into backend development, database management, REST APIs, and full-stack JavaScript.
+Currently, I'm strengthening my MERN Stack development skills through practical learning and hands-on experience at Saylani IT (SIT).
 
-Currently, I'm strengthening my MERN Stack development skills through practical learning and hands-on experience at **Saylani IT (SIT)**.
+I also contribute to the developer community as a Technical Team Member at Google Developer Groups on Campus – MAJU, while mentoring aspiring developers through my teaching role.
 
-I also contribute to the developer community as a **Technical Team Member at Google Developer Groups on Campus – MAJU**, while mentoring aspiring developers through my teaching role.
+Learn → Build → Solve → Improve → Ship.
+🏆 ACHIEVEMENTS & PROFESSIONAL ROLES
+🚀 SIT – Frontend Developer Bootcamp Intern
 
-> Learn → Build → Solve → Improve → Ship.
+Selected for the Frontend Developer Bootcamp Internship at Saylani IT (SIT), among 150 selected candidates out of approximately 900 applicants.
 
----
+🌐 Google Developer Groups on Campus – MAJU
 
-## 🏆 ACHIEVEMENTS & PROFESSIONAL ROLES
-
-### 🚀 SIT – Frontend Developer Bootcamp Intern
-
-Selected for the Frontend Developer Bootcamp Internship at Saylani IT (SIT), among **150 selected candidates out of approximately 900 applicants**.
-
-### 🌐 Google Developer Groups on Campus – MAJU
-
-**Technical Team Member | 2026–2027**
+Technical Team Member | 2026–2027
 
 Contributing to technical activities, student engagement, and technology-driven initiatives within the developer community.
 
-### 👨‍🏫 Career Boosting Learning Academy
+👨‍🏫 Career Boosting Learning Academy
 
-**Senior Web Development Instructor**
+Senior Web Development Instructor
 
 Mentoring students in frontend development, JavaScript, practical coding, debugging, and project-based learning.
----
 
-## 🟢 CURRENT FOCUS
-
-- 👨‍💻 Role: MERN Stack Developer Intern
-- ⚛️ Frontend: React.js Next.js
-- ⚙️ Backend: Node.js & Express.js
-- 🍃 Database: MongoDB
-- 🗄️ Additional Database: PostgreSQL
-- 🔌 APIs: REST APIs & Integration
-- 🔥 Backend Services: Supabase & Firebase
-- 🛠️ Tools: Git, GitHub & Postman
-- ☁️ Deployment: Vercel & Netlify
-- 📚 Learning: Advanced MERN Stack Development
-
----
-
-# 🧠 TECH STACK & TECHNOLOGIES
-
-### 💻 Languages
+🟢 CURRENT FOCUS
+👨‍💻 Role: MERN Stack Developer Intern
+⚛️ Frontend: React.js, Next.js
+⚙️ Backend: Node.js & Express.js
+🍃 Database: MongoDB
+🗄️ Additional Database: PostgreSQL
+🔌 APIs: REST APIs & Integration
+🔥 Backend Services: Supabase & Firebase
+🛠️ Tools: Git, GitHub & Postman
+☁️ Deployment: Vercel & Netlify
+📚 Learning: Advanced MERN Stack Development
+🧠 TECH STACK & TECHNOLOGIES
+💻 Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js"/>
 </p>
 
-`HTML5` `CSS3` `Bootstrap 5` `JavaScript ES6+`
+HTML5 CSS3 Bootstrap 5 JavaScript ES6+
 
-### ⚛️ Frontend Development
+⚛️ Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,next,typescript,tailwindcss"/>
 </p>
 
-`React.js` `Next.js` `Typescript` `Tailwind Css`
+React.js Next.js TypeScript Tailwind CSS
 
-### ⚙️ Backend Development
+⚙️ Backend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
 
-`Node.js` `Express.js` `REST APIs`
+Node.js Express.js REST APIs
 
-### 🗄️ Databases
+🗄️ Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
 </p>
 
-`MongoDB` `PostgreSQL`
+MongoDB PostgreSQL
 
-### 🔥 Backend Services
+🔥 Backend Services
 
 <p>
 <img src="https://skillicons.dev/icons?i=firebase,supabase"/>
 </p>
 
-`Firebase` `Supabase` `Authentication` `Database Integration`
+Firebase Supabase Authentication Database Integration
 
-### 🛠️ Tools & Development
+🛠️ Tools & Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
 </p>
 
-`Git` `GitHub` `VS Code` `Postman`
+Git GitHub VS Code Postman
 
-### ☁️ Deployment & Hosting
+☁️ Deployment & Hosting
 
 <p>
 <img src="https://skillicons.dev/icons?i=vercel,netlify"/>
 </p>
 
-`Vercel` `Netlify`
+Vercel Netlify
 
----
-
-# 🔥 MERN STACK
+🔥 MERN STACK
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
 
-### MongoDB → Express.js → React.js → Node.js
+MongoDB → Express.js → React.js → Node.js
 
-**Frontend | Backend | APIs | Database**
+Frontend | Backend | APIs | Database
 
 </div>
 
----
+🚀 FEATURED PROJECTS
+🔐 MERN Authentication System
 
-# 🚀 FEATURED PROJECTS
+A full-stack authentication system featuring user registration, login, protected routes, and JWT-based authentication.
 
-### 🔐 MERN Authentication System
+Technologies: React.js, Node.js, Express.js, MongoDB, JWT
 
-A full-stack authentication project featuring user registration, login, protected routes, and JWT-based authentication.
+💰 Smart Money Dashboard
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB, JWT
+A responsive personal finance dashboard designed to manage income and expenses with interactive features.
 
-### 💰 Smart Money Dashboard
+Technologies: HTML, CSS, JavaScript, LocalStorage
 
-A responsive personal finance dashboard for managing income and expenses with interactive features.
+🚦 Traffic Signal Checker
 
-**Technologies:** HTML, CSS, JavaScript, LocalStorage
+An interactive JavaScript application demonstrating conditional logic and dynamic user interface updates.
 
-### 🚦 Traffic Signal Checker
+Technologies: HTML, CSS, JavaScript
 
-An interactive JavaScript application demonstrating conditional logic and dynamic UI updates.
-
-**Technologies:** HTML, CSS, JavaScript
-
-### ⚛️ React Applications
+⚛️ React Applications
 
 A collection of React projects exploring reusable components, hooks, state management, routing, and API integration.
 
-**Technologies:** React.js, JavaScript, REST APIs
+Technologies: React.js, JavaScript, REST APIs
 
----
+👨‍🏫 WEB DEVELOPMENT INSTRUCTOR
 
-# 👨‍🏫 WEB DEVELOPMENT INSTRUCTOR
+I enjoy sharing my knowledge and helping beginners develop confidence in programming and web development.
 
-I enjoy sharing knowledge and helping beginners build confidence in programming.
+Teaching Areas
+HTML5 & CSS3
+Bootstrap 5
+JavaScript ES6+
+DOM Manipulation
+Git & GitHub
+Website Deployment
+Practical Web Development Projects
 
-### Teaching Areas
+Teaching Philosophy:
 
-- HTML5 & CSS3
-- Bootstrap 5
-- JavaScript ES6+
-- DOM Manipulation
-- Git & GitHub
-- Website Deployment
-- Practical Web Development Projects
-
-**Teaching Philosophy:**
-
-> Understand → Practice → Build → Deploy → Improve.
-
----
-
-# 🎯 2026 DEVELOPMENT GOALS
-
-- Strengthening advanced JavaScript concepts.
-- Building production-ready MERN applications.
-- Improving React.js architecture and state management.
-- Mastering Node.js and Express.js.
-- Learning secure authentication and authorization.
-- Improving MongoDB and PostgreSQL database design.
-- Developing scalable REST APIs.
-- Exploring modern software engineering practices.
-- Contributing to collaborative development projects.
-
----
-
-# 📊 GITHUB STATISTICS
+Understand → Practice → Build → Deploy → Improve.
+🎯 2026 DEVELOPMENT GOALS
+Strengthen advanced JavaScript concepts.
+Build production-ready MERN Stack applications.
+Improve React.js architecture and state management.
+Master Node.js and Express.js.
+Learn secure authentication and authorization.
+Improve MongoDB and PostgreSQL database design.
+Develop scalable REST APIs.
+Explore modern software engineering practices.
+Contribute to collaborative development projects.
+📊 GITHUB STATISTICS
 
 <div align="center">
 
@@ -219,9 +195,7 @@ I enjoy sharing knowledge and helping beginners build confidence in programming.
 
 </div>
 
----
-
-# 🐍 CONTRIBUTION GRAPH
+🐍 CONTRIBUTION GRAPH
 
 <div align="center">
 
@@ -229,25 +203,21 @@ I enjoy sharing knowledge and helping beginners build confidence in programming.
 
 </div>
 
----
-
-# 💡 MY DEVELOPER MINDSET
+💡 MY DEVELOPER MINDSET
 
 <div align="center">
 
-### THINK → DESIGN → DEVELOP → DEBUG → IMPROVE → SHIP
+THINK → DESIGN → DEVELOP → DEBUG → IMPROVE → SHIP
 
 <br/>
 
-**Build with purpose. Learn continuously. Improve consistently.**
+Build with purpose. Learn continuously. Improve consistently.
 
 </div>
 
----
+🤝 LET'S CONNECT
 
-# 🤝 LET'S CONNECT
-
-I'm always open to connecting with developers, mentors, technology enthusiasts, and organizations to share ideas, collaborate, and explore opportunities.
+I'm always open to connecting with developers, mentors, technology enthusiasts, and organizations to exchange ideas, collaborate on projects, and explore new opportunities.
 
 <div align="center">
 
@@ -261,7 +231,7 @@ I'm always open to connecting with developers, mentors, technology enthusiasts, 
 
 <br/><br/>
 
-### LEARN → BUILD → GROW 🚀
+LEARN → BUILD → GROW 🚀
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=gradient" width="100%"/>
 
