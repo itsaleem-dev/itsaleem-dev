@@ -285,7 +285,7 @@ Whether it's collaborating on projects, sharing knowledge, exploring opportuniti
 <a href="https://github.com/itsaleem-dev">
 <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/abdul-aleem-khatri-9aaba9389/">
+<a href="https://www.linkedin.com/in/abdulaleem-dev">
 <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
