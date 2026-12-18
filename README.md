@@ -12,9 +12,6 @@
 <a href="https://www.linkedin.com/in/abdul-aleem-khatri-9aaba9389/">
 <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
-<a href="https://nexovia-skills-academy.netlify.app">
-<img src="https://img.shields.io/badge/Nexovia-A8D500?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
-</a>
 
 <br/><br/>
 
