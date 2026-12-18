@@ -44,7 +44,7 @@ Alongside development, I actively contribute to the developer community as a **T
 
 ## 🏆 Achievements & Professional Experience
 
-### 🚀 Saylani Mass IT Training (SMIT)
+### 🚀 Saylani IT (SMIT)
 **Frontend Developer Bootcamp Intern**
 
 - Selected among approximately 150 candidates from around 900 applicants.
