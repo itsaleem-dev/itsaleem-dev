@@ -105,7 +105,7 @@ React.js • Next.js • Bootstrap 5 • Tailwind CSS
 ### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nest" />
 </p>
 
 Node.js • Express.js • REST API Development • Authentication
