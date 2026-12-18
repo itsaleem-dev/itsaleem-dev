@@ -26,7 +26,7 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hi, I'm **Abdul Aleem**, a Software Engineer, Full Stack Developer ( MERN ), Web Development Instructor, and Founder & CEO of Nexovia Skills Academy.
+Hi, I'm **Abdul Aleem**, a Software Engineer, Full Stack Developer ( MERN ), Web Development Instructor.
 
 I'm passionate about building modern web applications, solving real-world problems, and turning ideas into practical digital products.
 
@@ -57,13 +57,6 @@ Contributing to technical activities, student engagement, and technology-driven 
 **Senior Web Development Instructor**
 
 Mentoring students in frontend development, JavaScript, practical coding, debugging, and project-based learning.
-
-### 🏢 Nexovia Skills Academy
-
-**Founder & CEO**
-
-Leading the vision, strategy, branding, and operations of a career-focused technology learning platform.
-
 ---
 
 ## 🟢 CURRENT FOCUS
@@ -157,14 +150,6 @@ Leading the vision, strategy, branding, and operations of a career-focused techn
 
 # 🚀 FEATURED PROJECTS
 
-### 🎓 Nexovia Skills Academy
-
-A technology education platform focused on courses, applications, student learning, and practical skill development.
-
-**Technologies:** HTML, CSS, JavaScript, Supabase, PostgreSQL
-
-🔗 [Live Website](https://nexovia-skills-academy.netlify.app)
-
 ### 🔐 MERN Authentication System
 
 A full-stack authentication project featuring user registration, login, protected routes, and JWT-based authentication.
@@ -188,30 +173,6 @@ An interactive JavaScript application demonstrating conditional logic and dynami
 A collection of React projects exploring reusable components, hooks, state management, routing, and API integration.
 
 **Technologies:** React.js, JavaScript, REST APIs
-
----
-
-# 🏢 NEXOVIA SKILLS ACADEMY
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=120&text=NEXOVIA%20SKILLS%20ACADEMY&fontSize=26&fontColor=ffffff&animation=fadeIn&desc=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20GROW&descSize=15&descAlignY=76" width="90%"/>
-
-### Where Skills Become Opportunities.
-
-</div>
-
-I'm the Founder & CEO of **Nexovia Skills Academy**, a learning initiative focused on helping aspiring developers develop practical, industry-relevant skills.
-
-Our approach emphasizes:
-
-- Practical technology education
-- Live training and hands-on assignments
-- Real-world projects
-- Portfolio development
-- Career guidance and mentorship
-
-🔗 **Website:** https://nexovia-skills-academy.netlify.app
 
 ---
 
@@ -299,14 +260,6 @@ I'm always open to connecting with developers, mentors, technology enthusiasts, 
 
 <a href="https://www.linkedin.com/in/abdul-aleem-khatri-9aaba9389/">
 <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-
-<a href="https://nexovia-skills-academy.netlify.app">
-<img src="https://img.shields.io/badge/Nexovia-A8D500?style=for-the-badge&logo=googlechrome&logoColor=000000"/>
-</a>
-
-<a href="https://www.instagram.com/nexovia_.official/">
-<img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F"/>
 </a>
 
 <br/><br/>
