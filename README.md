@@ -32,7 +32,7 @@ I enjoy transforming ideas into practical applications, solving real-world probl
 
 My journey started with frontend development and has expanded into backend engineering, database management, REST API development, and full-stack JavaScript applications.
 
-Currently, I'm enhancing my full-stack development skills through hands-on learning and practical experience at **Saylani IT (SMIT)**.
+Currently, I'm enhancing my full-stack development skills through hands-on learning and practical experience at **Saylani IT (SIT)**.
 
 Alongside development, I actively contribute to the developer community as a **Technical Team Member at Google Developer Groups on Campus – MAJU** and mentor aspiring developers through teaching.
 
@@ -44,7 +44,7 @@ Alongside development, I actively contribute to the developer community as a **T
 
 ## 🏆 Achievements & Professional Experience
 
-### 🚀 Saylani IT (SMIT)
+### 🚀 Saylani IT (SIT)
 **Frontend Developer Bootcamp Intern**
 
 - Selected among approximately 150 candidates from around 900 applicants.
